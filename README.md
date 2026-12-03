@@ -88,3 +88,14 @@ revisions, plus executed and unavailable checks. Membership in ADOPTION.md is
 not conformance. Preserve historical assessments under their original versions;
 changed obligations require reassessment. Restrict automatic fixes to mechanical
 changes whose meaning is established; scientific choices require evidence.
+
+<!-- adjacent:start -->
+
+## 🔗 Adjacent Repositories
+
+- [appeler/naampy](https://github.com/appeler/naampy) — Infer Sociodemographic Characteristics from Names Using Indian Electoral Rolls
+- [appeler/ethnicolr](https://github.com/appeler/ethnicolr) — Canonical package for name-based race and ethnicity estimates using Census, voter-file, and Wikipedia/Wikidata models.
+
+_Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
+
+<!-- adjacent:end -->
