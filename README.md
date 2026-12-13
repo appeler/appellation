@@ -93,6 +93,7 @@ changes whose meaning is established; scientific choices require evidence.
 
 ## 🔗 Adjacent Repositories
 
+- [appeler/uncertain_names](https://github.com/appeler/uncertain_names) — estimate uncertainty using dropout and conformal prediction
 - [appeler/naampy](https://github.com/appeler/naampy) — Infer Sociodemographic Characteristics from Names Using Indian Electoral Rolls
 - [appeler/ethnicolr](https://github.com/appeler/ethnicolr) — Canonical package for name-based race and ethnicity estimates using Census, voter-file, and Wikipedia/Wikidata models.
 
